@@ -1,0 +1,2 @@
+# Malaria_Detection
+MALARIA DETECTION MODEL
